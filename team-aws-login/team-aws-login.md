@@ -2,6 +2,10 @@
 
 Team service exposes a endpoint that allows a user to get a url that logs the user into AWS Console with the role assigned to a team the user is member of. Team service uses 2 AWS services in process of creating a login url: AWS Cognito is used to assume the role assigned to the team. AWS Federation Services is used to login with the assumed role and get a sign-in token which can be used create the desired login url.
 
+[[images/team-aws-login.png|sequence diagram]]
+
+[[/images/team-aws-login.png|sequence diagram]]
+
 ![sequence diagram](images/team-aws-login.png)
 
 See team-aws-login.puml for plant uml sequence diagram.
