@@ -6,7 +6,7 @@ Team service exposes a endpoint that allows a user to get a url that logs the us
 
 ![sequence diagram](team-aws-login.png)
 
-See [team-aws-login.puml](team-aws-login.puml "plant uml") for plant uml sequence diagram.
+See [team-aws-login.puml](./team-aws-login.puml "plant uml") for plant uml sequence diagram.
 
 ## Prerequisite
 
