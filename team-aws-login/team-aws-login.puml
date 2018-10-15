@@ -1,4 +1,4 @@
-@startUml Get AWS cli login url
+@startUml Get-AWS-cli-login-url
     autonumber
 
     actor User
