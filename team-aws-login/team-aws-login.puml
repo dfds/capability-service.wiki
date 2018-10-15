@@ -1,0 +1,28 @@
+@startUml Get AWS cli login url
+    autonumber
+
+    actor User
+    participant Blaster
+    participant "Team service"
+    participant "AWS Cognito"
+
+    User -> Blaster: Get team console url
+    activate Blaster
+    Blaster -> "Team service": Get team console url
+    activate "Team service"
+    "Team service" -> "AWS Cognito": Assume team role
+    activate "AWS Cognito"  
+    "AWS Cognito" -->> "Team service": Assumed role
+    deactivate "AWS Cognito"
+    "Team service" -> "AWS federation endpoint": Get sign-in token
+    activate "AWS federation endpoint"
+    "AWS federation endpoint" -->> "Team service": Sign-in token
+    deactivate "AWS federation endpoint"
+  
+    "Team service" -> "Team service" : Create url from sign-in token
+    "Team service" -->> Blaster: Team console url
+        
+    deactivate "Team service"
+    Blaster -->> User: Team console url
+    deactivate Blaster
+@endUml
